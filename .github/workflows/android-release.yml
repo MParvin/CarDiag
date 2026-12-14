@@ -66,16 +66,18 @@ jobs:
             ./gradlew assembleDebug --no-daemon
           fi
 
-      - name: Locate generated APK
+      - name: Locate and rename generated APK to Diag.apk
         id: locate_apk
         run: |
-          APK_FILE=$(find app/build/outputs/apk -type f -name "*.apk" | head -n 1)
+          APK_FILE=$(find app/build/outputs/apk -type f -name "*.apk" ! -name "Diag.apk" | head -n 1)
           if [ -z "$APK_FILE" ]; then
             echo "Error: No .apk file found under app/build/outputs/apk/"
             exit 1
           fi
-          echo "Found APK: $APK_FILE"
-          echo "apk_path=$APK_FILE" >> "$GITHUB_OUTPUT"
+          RENAMED_APK="$(dirname "$APK_FILE")/Diag.apk"
+          cp "$APK_FILE" "$RENAMED_APK"
+          echo "Found APK: $APK_FILE -> Prepared release asset: $RENAMED_APK"
+          echo "apk_path=$RENAMED_APK" >> "$GITHUB_OUTPUT"
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2

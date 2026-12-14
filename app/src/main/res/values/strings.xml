@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Dena Diag</string>
+    <string name="nav_vehicle">Vehicle</string>
+    <string name="nav_telemetry">Telemetry</string>
+    <string name="nav_dtc">Fault Codes</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="banner_content_description">Dena Plus diagnostic cockpit banner</string>
+</resources>

@@ -1,0 +1,71 @@
+{
+  "profileId": "ikco_dena_plus_v1",
+  "displayNameFa": "دنا پلاس",
+  "displayNameEn": "IKCO Dena Plus",
+  "engineFamily": "EF7 / EF7-TC (1.7L 16V / Turbo)",
+  "defaultProtocol": "ATSP0",
+  "supportedProtocols": [
+    {
+      "code": "ATSP0",
+      "label": "Auto Detect (ATSP0)",
+      "description": "Recommended default — lets ELM327 scan CAN & KWP automatically"
+    },
+    {
+      "code": "ATSP6",
+      "label": "ISO 15765-4 CAN (11-bit, 500 kbps)",
+      "description": "Common on newer Dena Plus / EF7-TC Bosch ME17 / Continental ECUs"
+    },
+    {
+      "code": "ATSP7",
+      "label": "ISO 15765-4 CAN (29-bit, 500 kbps)",
+      "description": "Extended 29-bit CAN addressing fallback"
+    },
+    {
+      "code": "ATSP5",
+      "label": "ISO 14230-4 KWP (Fast Init)",
+      "description": "Common on older IKCO Bosch ME7.4.4 / Siemens S2000 / K-Line ECUs"
+    },
+    {
+      "code": "ATSP4",
+      "label": "ISO 14230-4 KWP (5 Baud Init)",
+      "description": "Slow-init K-Line fallback for legacy ECUs"
+    },
+    {
+      "code": "ATSP3",
+      "label": "ISO 9141-2",
+      "description": "Legacy K-Line fallback"
+    }
+  ],
+  "customHeader": "",
+  "ecuNotes": "دنا پلاس (EF7 / EF7 Turbo) — معمولاً با پروتکل CAN 11-bit 500kbps (ATSP6) یا KWP2000 (ATSP5) متصل می‌شود. در صورت نیاز به تست مستقیم ECU موتور روی باس CAN، هدر ATSH7E0 قابل تنظیم است.",
+  "initSequence": [
+    "ATZ",
+    "ATE0",
+    "ATL0",
+    "ATS0",
+    "ATH1"
+  ],
+  "defaultPollingIntervalMs": 500,
+  "customPids": [
+    {
+      "id": "dena_custom_example_oil_temp",
+      "enabled": false,
+      "nameEn": "Engine Oil Temp (Placeholder)",
+      "nameFa": "دمای روغن موتور (نمونه قابل تنظیم)",
+      "command": "22F45C",
+      "header": "7E0",
+      "unit": "°C",
+      "formulaHint": "A - 40 (Verify UDS DID against your Dena Plus ECU variant in Terminal)"
+    },
+    {
+      "id": "dena_custom_example_knock",
+      "enabled": false,
+      "nameEn": "Knock Retard (Placeholder)",
+      "nameFa": "اصلاح آوانس ناک (نمونه قابل تنظیم)",
+      "command": "221104",
+      "header": "7E0",
+      "unit": "°",
+      "formulaHint": "Verify manufacturer DID via Raw Terminal before enabling"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Dena Diag",
+  "description": "100% offline OBD-II Bluetooth car diagnostics for Dena Plus (دنا پلاس) with ELM327 live telemetry, DTC reader/clearer, and raw terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

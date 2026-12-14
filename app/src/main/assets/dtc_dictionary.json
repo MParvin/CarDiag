@@ -1,0 +1,430 @@
+{
+  "version": "1.0.0-offline",
+  "sourceNote": "Bundled Offline OBD-II SAE J2012 & Dena Plus (EF7) Diagnostic Dictionary",
+  "codes": [
+    {
+      "code": "P0105",
+      "system": "Fuel & Air Metering",
+      "severity": "MEDIUM",
+      "titleEn": "Manifold Absolute Pressure (MAP) / Barometric Circuit Malfunction",
+      "titleFa": "خطای مدار سنسور فشار هوای ورودی (مپ سنسور)",
+      "hintFa": "سوکت، سیم‌کشی و نشتی هوای منیفولد سنسور MAP موتور EF7 بررسی شود."
+    },
+    {
+      "code": "P0106",
+      "system": "Fuel & Air Metering",
+      "severity": "MEDIUM",
+      "titleEn": "Manifold Absolute Pressure (MAP) Circuit Range/Performance",
+      "titleFa": "عملکرد خارج از محدوده سنسور فشار منیفولد (MAP)",
+      "hintFa": "گرفتگی لوله خلاء، نشتی هوا یا کثیفی سنسور مپ را بررسی کنید."
+    },
+    {
+      "code": "P0107",
+      "system": "Fuel & Air Metering",
+      "severity": "MEDIUM",
+      "titleEn": "MAP Sensor Circuit Low Input",
+      "titleFa": "ولتاژ پایین مدار سنسور مپ (MAP)",
+      "hintFa": "احتمال اتصال کوتاه به بدنه یا خرابی سنسور مپ وجود دارد."
+    },
+    {
+      "code": "P0108",
+      "system": "Fuel & Air Metering",
+      "severity": "MEDIUM",
+      "titleEn": "MAP Sensor Circuit High Input",
+      "titleFa": "ولتاژ بالای مدار سنسور مپ (MAP)",
+      "hintFa": "احتمال قطعی سیم منفی سنسور یا خرابی سنسور مپ وجود دارد."
+    },
+    {
+      "code": "P0110",
+      "system": "Fuel & Air Metering",
+      "severity": "LOW",
+      "titleEn": "Intake Air Temperature (IAT) Sensor Circuit Malfunction",
+      "titleFa": "خطای مدار سنسور دمای هوای ورودی (IAT)",
+      "hintFa": "در EF7 معمولاً با سنسور مپ یکپارچه است؛ سوکت مپ سنسور را بررسی کنید."
+    },
+    {
+      "code": "P0112",
+      "system": "Fuel & Air Metering",
+      "severity": "LOW",
+      "titleEn": "Intake Air Temperature (IAT) Sensor Circuit Low",
+      "titleFa": "ولتاژ پایین سنسور دمای هوای ورودی",
+      "hintFa": "اتصال کوتاه در سیم‌کشی سنسور IAT/MAP بررسی شود."
+    },
+    {
+      "code": "P0113",
+      "system": "Fuel & Air Metering",
+      "severity": "LOW",
+      "titleEn": "Intake Air Temperature (IAT) Sensor Circuit High",
+      "titleFa": "ولتاژ بالای سنسور دمای هوای ورودی",
+      "hintFa": "قطعی مدار یا قطع بودن سوکت سنسور IAT/MAP بررسی شود."
+    },
+    {
+      "code": "P0115",
+      "system": "Cooling & Thermal",
+      "severity": "HIGH",
+      "titleEn": "Engine Coolant Temperature (ECT) Sensor Circuit Malfunction",
+      "titleFa": "خطای مدار سنسور دمای آب موتور (فشنگی آب)",
+      "hintFa": "عملکرد فشنگی آب و فن رادیاتور دنا پلاس فوراً بررسی شود."
+    },
+    {
+      "code": "P0117",
+      "system": "Cooling & Thermal",
+      "severity": "HIGH",
+      "titleEn": "Engine Coolant Temperature Sensor Circuit Low",
+      "titleFa": "ولتاژ پایین مدار سنسور دمای آب",
+      "hintFa": "احتمال اتصال کوتاه سیم سنسور به منفی یا خرابی سنسور دما."
+    },
+    {
+      "code": "P0118",
+      "system": "Cooling & Thermal",
+      "severity": "HIGH",
+      "titleEn": "Engine Coolant Temperature Sensor Circuit High",
+      "titleFa": "ولتاژ بالای مدار سنسور دمای آب",
+      "hintFa": "احتمال قطعی سوکت سنسور دما؛ در این حالت فن دور تند ممکن است یکسره شود."
+    },
+    {
+      "code": "P0120",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle Position Sensor (TPS) 'A' Circuit Malfunction",
+      "titleFa": "خطای مدار سنسور موقعیت دریچه گاز (پتانسیومتر A)",
+      "hintFa": "در دنا پلاس دریچه گاز برقی است؛ سوکت دریچه گاز و تمیزی آن بررسی شود."
+    },
+    {
+      "code": "P0121",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle Position Sensor 'A' Range/Performance",
+      "titleFa": "عملکرد نامعتبر سنسور دریچه گاز (A)",
+      "hintFa": "عدم تطابق سیگنال دو مسیر پتانسیومتر دریچه گاز برقی."
+    },
+    {
+      "code": "P0122",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle Position Sensor 'A' Circuit Low Input",
+      "titleFa": "ولتاژ پایین سنسور دریچه گاز (A)",
+      "hintFa": "سیم‌کشی دریچه گاز برقی یا تغذیه ۵ ولت بررسی شود."
+    },
+    {
+      "code": "P0123",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle Position Sensor 'A' Circuit High Input",
+      "titleFa": "ولتاژ بالای سنسور دریچه گاز (A)",
+      "hintFa": "بررسی اتصال سیم‌ها و انجام ریست و تطبیق دریچه گاز."
+    },
+    {
+      "code": "P0130",
+      "system": "O2 & Emissions",
+      "severity": "MEDIUM",
+      "titleEn": "O2 Sensor Circuit (Bank 1 Sensor 1)",
+      "titleFa": "خطای مدار سنسور اکسیژن بالا (سنسور اول)",
+      "hintFa": "سوکت، سیم‌کشی و ولتاژ نوسانی سنسور اکسیژن اول بررسی شود."
+    },
+    {
+      "code": "P0131",
+      "system": "O2 & Emissions",
+      "severity": "MEDIUM",
+      "titleEn": "O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)",
+      "titleFa": "ولتاژ پایین سنسور اکسیژن بالا (مخلوط رقیق یا خرابی سنسور)",
+      "hintFa": "نشتی هوای اگزوز یا سوخت‌رسانی ضعیف را هم بررسی کنید."
+    },
+    {
+      "code": "P0132",
+      "system": "O2 & Emissions",
+      "severity": "MEDIUM",
+      "titleEn": "O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)",
+      "titleFa": "ولتاژ بالای سنسور اکسیژن بالا (مخلوط غنی یا اتصال)",
+      "hintFa": "احتمال خرابی سنسور اکسیژن یا چکه کردن انژکتورها."
+    },
+    {
+      "code": "P0134",
+      "system": "O2 & Emissions",
+      "severity": "MEDIUM",
+      "titleEn": "O2 Sensor Circuit No Activity Detected (Bank 1 Sensor 1)",
+      "titleFa": "عدم تشخیص فعالیت از سنسور اکسیژن اول",
+      "hintFa": "قطعی مدار سیگنال سنسور اکسیژن یا خرابی کامل المنت حسگر."
+    },
+    {
+      "code": "P0135",
+      "system": "O2 & Emissions",
+      "severity": "LOW",
+      "titleEn": "O2 Sensor Heater Circuit (Bank 1 Sensor 1)",
+      "titleFa": "خطای مدار گرمکن سنسور اکسیژن بالا",
+      "hintFa": "فیوز گرمکن سنسور اکسیژن و مقاومت هیتر سنسور بررسی شود."
+    },
+    {
+      "code": "P0136",
+      "system": "O2 & Emissions",
+      "severity": "LOW",
+      "titleEn": "O2 Sensor Circuit (Bank 1 Sensor 2)",
+      "titleFa": "خطای مدار سنسور اکسیژن پایین (بعد از کاتالیزور)",
+      "hintFa": "سیم‌کشی زیر خودرو و سوکت سنسور دوم بررسی شود."
+    },
+    {
+      "code": "P0141",
+      "system": "O2 & Emissions",
+      "severity": "LOW",
+      "titleEn": "O2 Sensor Heater Circuit (Bank 1 Sensor 2)",
+      "titleFa": "خطای مدار گرمکن سنسور اکسیژن دوم",
+      "hintFa": "مقاومت گرمکن سنسور دوم و فیوز مربوطه بررسی شود."
+    },
+    {
+      "code": "P0171",
+      "system": "Fuel Trim",
+      "severity": "MEDIUM",
+      "titleEn": "System Too Lean (Bank 1)",
+      "titleFa": "رقیق بودن مخلوط سوخت و هوا (Lean)",
+      "hintFa": "فشار پمپ بنزین، گرفتگی انژکتورها یا نشتی هوای منیفولد (واکیوم) بررسی شود."
+    },
+    {
+      "code": "P0172",
+      "system": "Fuel Trim",
+      "severity": "MEDIUM",
+      "titleEn": "System Too Rich (Bank 1)",
+      "titleFa": "غنی بودن مخلوط سوخت و هوا (Rich)",
+      "hintFa": "چک کردن انژکتورها، سنسور اکسیژن، مپ سنسور و شیر کنیستر."
+    },
+    {
+      "code": "P0201",
+      "system": "Fuel Injection",
+      "severity": "HIGH",
+      "titleEn": "Injector Circuit/Open - Cylinder 1",
+      "titleFa": "خطای مدار انژکتور سیلندر ۱",
+      "hintFa": "سوکت، سیم‌کشی و مقاومت بوبین انژکتور سیلندر ۱ بررسی شود."
+    },
+    {
+      "code": "P0202",
+      "system": "Fuel Injection",
+      "severity": "HIGH",
+      "titleEn": "Injector Circuit/Open - Cylinder 2",
+      "titleFa": "خطای مدار انژکتور سیلندر ۲",
+      "hintFa": "سوکت، سیم‌کشی و مقاومت بوبین انژکتور سیلندر ۲ بررسی شود."
+    },
+    {
+      "code": "P0203",
+      "system": "Fuel Injection",
+      "severity": "HIGH",
+      "titleEn": "Injector Circuit/Open - Cylinder 3",
+      "titleFa": "خطای مدار انژکتور سیلندر ۳",
+      "hintFa": "سوکت، سیم‌کشی و مقاومت بوبین انژکتور سیلندر ۳ بررسی شود."
+    },
+    {
+      "code": "P0204",
+      "system": "Fuel Injection",
+      "severity": "HIGH",
+      "titleEn": "Injector Circuit/Open - Cylinder 4",
+      "titleFa": "خطای مدار انژکتور سیلندر ۴",
+      "hintFa": "سوکت، سیم‌کشی و مقاومت بوبین انژکتور سیلندر ۴ بررسی شود."
+    },
+    {
+      "code": "P0220",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle/Pedal Position Sensor/Switch 'B' Circuit",
+      "titleFa": "خطای مدار سنسور موقعیت دریچه گاز / پدال (B)",
+      "hintFa": "سنسور پدال گاز برقی و دریچه گاز برقی دنا پلاس بررسی شود."
+    },
+    {
+      "code": "P0222",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle/Pedal Position Sensor 'B' Circuit Low",
+      "titleFa": "ولتاژ پایین سنسور دریچه گاز / پدال (B)",
+      "hintFa": "اتصال کوتاه یا قطعی سیم تغذیه در مسیر پدال/دریچه گاز برقی."
+    },
+    {
+      "code": "P0223",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle/Pedal Position Sensor 'B' Circuit High",
+      "titleFa": "ولتاژ بالای سنسور دریچه گاز / پدال (B)",
+      "hintFa": "بررسی اتصال منفی پتانسیومتر B و سوکت دریچه گاز."
+    },
+    {
+      "code": "P0300",
+      "system": "Ignition & Misfire",
+      "severity": "HIGH",
+      "titleEn": "Random/Multiple Cylinder Misfire Detected",
+      "titleFa": "خطای احتراق ناقص تصادفی یا چند سیلندر (میس‌فایر)",
+      "hintFa": "در EF7 شمع‌ها، وایر/کوئل دوبل یا تکی، فشار سوخت و کمپرس سیلندرها بررسی شود."
+    },
+    {
+      "code": "P0301",
+      "system": "Ignition & Misfire",
+      "severity": "HIGH",
+      "titleEn": "Cylinder 1 Misfire Detected",
+      "titleFa": "احتراق ناقص در سیلندر ۱",
+      "hintFa": "شمع، کوئل، وایر و انژکتور سیلندر ۱ بررسی شود."
+    },
+    {
+      "code": "P0302",
+      "system": "Ignition & Misfire",
+      "severity": "HIGH",
+      "titleEn": "Cylinder 2 Misfire Detected",
+      "titleFa": "احتراق ناقص در سیلندر ۲",
+      "hintFa": "شمع، کوئل، وایر و انژکتور سیلندر ۲ بررسی شود."
+    },
+    {
+      "code": "P0303",
+      "system": "Ignition & Misfire",
+      "severity": "HIGH",
+      "titleEn": "Cylinder 3 Misfire Detected",
+      "titleFa": "احتراق ناقص در سیلندر ۳",
+      "hintFa": "شمع، کوئل، وایر و انژکتور سیلندر ۳ بررسی شود."
+    },
+    {
+      "code": "P0304",
+      "system": "Ignition & Misfire",
+      "severity": "HIGH",
+      "titleEn": "Cylinder 4 Misfire Detected",
+      "titleFa": "احتراق ناقص در سیلندر ۴",
+      "hintFa": "شمع، کوئل، وایر و انژکتور سیلندر ۴ بررسی شود."
+    },
+    {
+      "code": "P0325",
+      "system": "Ignition & Knock",
+      "severity": "MEDIUM",
+      "titleEn": "Knock Sensor 1 Circuit Malfunction",
+      "titleFa": "خطای مدار سنسور ضربه (ناک سنسور)",
+      "hintFa": "محل نصب و گشتاور پیچ ناک سنسور روی بلوک موتور EF7 و سوکت آن بررسی شود."
+    },
+    {
+      "code": "P0335",
+      "system": "Timing & Position",
+      "severity": "HIGH",
+      "titleEn": "Crankshaft Position Sensor 'A' Circuit",
+      "titleFa": "خطای مدار سنسور دور موتور (میل‌لنگ)",
+      "hintFa": "سنسور دور موتور، فاصله هوایی با فلایویل و سیم‌کشی بررسی شود (باعث بد روشن شدن یا خاموشی می‌شود)."
+    },
+    {
+      "code": "P0340",
+      "system": "Timing & Position",
+      "severity": "MEDIUM",
+      "titleEn": "Camshaft Position Sensor 'A' Circuit",
+      "titleFa": "خطای مدار سنسور موقعیت میل‌سوپاپ (فاز)",
+      "hintFa": "سنسور میل‌سوپاپ، تایم موتور و عملکرد شیر CVVT در موتور EF7 بررسی شود."
+    },
+    {
+      "code": "P0351",
+      "system": "Ignition & Misfire",
+      "severity": "HIGH",
+      "titleEn": "Ignition Coil 'A' Primary/Secondary Circuit",
+      "titleFa": "خطای مدار کوئل سیلندر A (اول)",
+      "hintFa": "کوئل و سیم‌کشی تغذیه/تحریک کوئل بررسی شود."
+    },
+    {
+      "code": "P0352",
+      "system": "Ignition & Misfire",
+      "severity": "HIGH",
+      "titleEn": "Ignition Coil 'B' Primary/Secondary Circuit",
+      "titleFa": "خطای مدار کوئل سیلندر B (دوم)",
+      "hintFa": "کوئل و سیم‌کشی تغذیه/تحریک کوئل بررسی شود."
+    },
+    {
+      "code": "P0420",
+      "system": "O2 & Emissions",
+      "severity": "MEDIUM",
+      "titleEn": "Catalyst System Efficiency Below Threshold",
+      "titleFa": "کاهش راندمان مبدل کاتالیستی (کاتالیزور)",
+      "hintFa": "بررسی سلامت کاتالیزور و مقایسه عملکرد سنسور اکسیژن اول و دوم."
+    },
+    {
+      "code": "P0443",
+      "system": "EVAP",
+      "severity": "LOW",
+      "titleEn": "Evaporative Emission System Purge Control Valve Circuit",
+      "titleFa": "خطای مدار شیر برقی کنیستر (پاک‌سازی بخارات بنزین)",
+      "hintFa": "سوکت و بوبین شیر برقی کنیستر بررسی شود."
+    },
+    {
+      "code": "P0500",
+      "system": "Vehicle Speed",
+      "severity": "MEDIUM",
+      "titleEn": "Vehicle Speed Sensor (VSS) Malfunction",
+      "titleFa": "خطای سنسور سرعت خودرو (کیلومتر)",
+      "hintFa": "سنسور سرعت روی گیربکس یا سیگنال سرعت از یونیت ABS بررسی شود."
+    },
+    {
+      "code": "P0505",
+      "system": "Idle Control",
+      "severity": "MEDIUM",
+      "titleEn": "Idle Air Control System Malfunction",
+      "titleFa": "خطای سیستم کنترل دور آرام (آیدل)",
+      "hintFa": "تمیزی دریچه گاز برقی و انجام آداپتیشن دریچه گاز بررسی شود."
+    },
+    {
+      "code": "P0562",
+      "system": "Power & Charging",
+      "severity": "MEDIUM",
+      "titleEn": "System Voltage Low",
+      "titleFa": "ولتاژ پایین سیستم برق خودرو",
+      "hintFa": "سلامت باتری، دینام، آفتامات و اتصالات منفی بدنه و موتور بررسی شود."
+    },
+    {
+      "code": "P0563",
+      "system": "Power & Charging",
+      "severity": "MEDIUM",
+      "titleEn": "System Voltage High",
+      "titleFa": "ولتاژ بالای سیستم برق خودرو",
+      "hintFa": "رگولاتور (آفتامات) دینام احتمالاً ولتاژ بیش از حد تولید می‌کند."
+    },
+    {
+      "code": "P0606",
+      "system": "ECU Internal",
+      "severity": "HIGH",
+      "titleEn": "Control Module Processor Fault",
+      "titleFa": "خطای پردازنده داخلی کامپیوتر خودرو (ECU)",
+      "hintFa": "تغذیه، رله دوبل، اتصالات منفی ECU و نوسانات برق بررسی شود."
+    },
+    {
+      "code": "P2101",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle Actuator Control Motor Circuit Range/Performance",
+      "titleFa": "خطای عملکرد موتور عملگر دریچه گاز برقی",
+      "hintFa": "گیر کردن پولکی دریچه گاز، کثیفی یا خرابی موتور دریچه گاز برقی."
+    },
+    {
+      "code": "P2135",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+      "titleFa": "عدم همبستگی ولتاژ دو مسیر سنسور دریچه گاز",
+      "hintFa": "یکی از خطاهای رایج دریچه گاز برقی؛ سوکت و دسته‌سیم تا ECU چک شود."
+    },
+    {
+      "code": "P2138",
+      "system": "Throttle & Pedal",
+      "severity": "HIGH",
+      "titleEn": "Throttle/Pedal Position Sensor/Switch 'D'/'E' Voltage Correlation",
+      "titleFa": "عدم همبستگی ولتاژ دو مسیر سنسور پدال گاز برقی",
+      "hintFa": "سوکت پدال گاز برقی و رطوبت یا سولفاته در مسیر سیم‌کشی بررسی شود."
+    },
+    {
+      "code": "U0001",
+      "system": "Network / CAN Bus",
+      "severity": "HIGH",
+      "titleEn": "High Speed CAN Communication Bus",
+      "titleFa": "خطای ارتباطی باس شبکه CAN پرسرعت",
+      "hintFa": "سیم‌های CAN-H / CAN-L، اتصالات BCM/FN و مقاومت انتهایی شبکه بررسی شود."
+    },
+    {
+      "code": "U0100",
+      "system": "Network / CAN Bus",
+      "severity": "HIGH",
+      "titleEn": "Lost Communication With ECM/PCM 'A'",
+      "titleFa": "قطع ارتباط شبکه با کامپیوتر موتور (ECU)",
+      "hintFa": "تغذیه ECU، رله اصلی و خطوط CAN بررسی شود."
+    },
+    {
+      "code": "U0121",
+      "system": "Network / CAN Bus",
+      "severity": "MEDIUM",
+      "titleEn": "Lost Communication With Anti-Lock Brake System (ABS)",
+      "titleFa": "قطع ارتباط شبکه با یونیت ترمز ABS",
+      "hintFa": "فیوز ABS، سوکت یونیت ABS و خط CAN بررسی شود."
+    }
+  ]
+}
